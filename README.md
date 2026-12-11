@@ -160,3 +160,16 @@ Hoping to see you soon.<br>
 <br>
 
 ## <div align=center>Open the eyes to see the world when the world like to see you.<br><br>向热爱着你的世界投入拥抱</div><br>
+
+## License
+
+Source code is licensed under the Apache License 2.0 — see [LICENSE](LICENSE) and
+[NOTICE](NOTICE).
+
+## Third-party assets
+
+This repository bundles artwork and audio collected from Pixiv and other public
+sources for demonstration. Copyright belongs to the original authors. They are
+**not** covered by the Apache-2.0 licence of this repository, and that licence
+grants no rights over them. If you are a rights holder and would like something
+removed, open an issue and it will be taken down.
